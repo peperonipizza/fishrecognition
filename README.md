@@ -1,5 +1,9 @@
 # Runnen op habrok
 
+## Probleem
+Hieronder mijn plan voor hoe we konden runnen op Habrok. Helaas werkt dit niet want ik zit met requirement die je op de compute node moet krijgen en ik weet niet zeker of je vanaf de compute node de dataset kan downloaden of dat je dat eerder moet doen. Ga er nog een keer naar kijken.
+
+
 ## Edit
 Editen kan gewoon in de notebook. Als je dan iets wil runnen, moet je het converten naar python script om het op Habrok te krijgen. Die stap komt later.
 
