@@ -1,0 +1,1 @@
+jupyter nbconvert --to script fish.ipynb --TagRemovePreprocessor.enabled=True --TagRemovePreprocessor.remove_cell_tags='{"ignore"}'
